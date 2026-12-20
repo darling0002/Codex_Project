@@ -9,6 +9,8 @@ dist/
 
 # 本机设置和录制数据
 *.json
+!/templates/config.template.json
+!/templates/recording.template.json
 *.dat
 .env
 .env.*

@@ -4,9 +4,13 @@
 
 一款适用于 Windows 的键盘和鼠标自动化工具。可以分别设置多个按键的触发周期，用同一个热键控制键盘与鼠标，也可以录制一段鼠标操作，按指定速度回放。
 
+**Windows x64 免安装版**　[下载完整 ZIP](https://github.com/darling0002/Codex_Project/releases/download/key_auto-v1.0.0/KeyAuto-v1.0.0-win-x64.zip) · [只下载 EXE](https://github.com/darling0002/Codex_Project/releases/download/key_auto-v1.0.0/KeyAuto.exe) · [下载与使用说明](docs/Usage.md)
+
+完整包解压后双击 `键盘连点器.exe` 即可运行，无需安装 Python。单独下载的 `KeyAuto.exe` 也可直接运行。[配置模板](templates/config.template.json)和[录制模板](templates/recording.template.json)可按需下载。
+
 ![键盘连点器的默认界面，包含十行独立的按键设置](docs/keyboard.png)
 
-## 快速开始
+## 从源码运行
 
 建议使用 Windows 和 Python 3.12。下载并解压本分支源码后，在包含 `requirements.txt` 的目录打开 PowerShell，依次执行以下命令。
 
