@@ -1,0 +1,14 @@
+# Python 环境与构建产物
+.deps/
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.exe
+
+# 本机设置和录制数据
+*.json
+*.dat
+.env
+.env.*
